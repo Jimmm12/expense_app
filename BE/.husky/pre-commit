@@ -1,0 +1,9 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "🔍 Running lint checks..."
+npx eslint .
+echo "✨ Formatting code..."
+npx prettier --write .
+echo "🧹 Running lint-staged..."
+npx lint-staged
